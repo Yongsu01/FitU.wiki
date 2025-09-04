@@ -23,3 +23,13 @@
 * 백엔드
     * Spring Boot
     * MySQL
+
+------
+# 문서
+* [FitU 1차 개발 Github 주소](https://github.com/Yongsu01/HSP)
+
+# 라이브러리 설치
+* npm install recharts
+* npm install react-easy-crop
+* npm install react-day-picker
+* npm install dayjs
