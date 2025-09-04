@@ -13,3 +13,13 @@
 
 ## 목표
 본 프로젝트 FitU는 운동 초보자가 우리의 루틴 추천 서비스를 이용하여 체계적이고 부상 없이 올바른 운동 습관을 가질 수 있도록 한다.
+
+## 기술 스택
+* 프론트엔드
+    * React
+    * TypeScript
+    * Styled-Components
+
+* 백엔드
+    * Spring Boot
+    * MySQL
