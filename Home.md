@@ -25,8 +25,9 @@
     * MySQL
 
 ------
-# 문서
-* [FitU 1차 개발 Github 주소](https://github.com/Yongsu01/HSP)
+# FitU 문서
+* [1차 개발 Github](https://github.com/Yongsu01/HSP)
+* [1차 개발 Github 위키](https://github.com/Yongsu01/HSP/wiki)
 
 # 라이브러리 설치
 * npm install recharts
