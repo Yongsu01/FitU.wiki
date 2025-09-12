@@ -37,8 +37,11 @@
 * [2차 개발 Figma](https://www.figma.com/design/7pOfPqGaoap24mysUHlSdu/%ED%97%AC%EB%A6%B0%EC%9D%B4%EB%A5%BC-%EC%9C%84%ED%95%9C-FitU-%EC%B9%B4%EC%B9%B4%EC%98%A4-%EA%B3%84%EC%A0%95%EC%9C%BC%EB%A1%9C-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-%EC%9D%B4%EB%A9%94%EC%9D%BC%EB%A1%9C-%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0-%EC%95%84%EC%9D%B4%EB%94%94-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%95%84%EC%9D%B4%EB%94%94-%EC%B0%BE%EA%B8%B0--%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%B0%BE%EA%B8%B0--%EB%A1%9C%EA%B7%B8%EC%9D%B8?node-id=0-1&t=W63v8B7mRkBBZjb8-1)
 
 # 라이브러리 설치
+
 * npm install recharts
+
 * npm install react-easy-crop
 * npm install react-day-picker
+
 * npm install dayjs
 * npm install date-fns
