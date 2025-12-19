@@ -59,6 +59,6 @@
 
 * npm install dayjs
 * npm install date-fns
-<p> 채팅 <p>
+
 * npm install @stomp/stompjs
 * npm i sockjs
