@@ -61,4 +61,4 @@
 * npm install date-fns
 
 * npm install @stomp/stompjs
-* npm i sockjs
+* npm install sockjs
